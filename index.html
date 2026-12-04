@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; media-src 'self'; form-action 'none'; base-uri 'none'">
+<title>La comanda bajo presión</title>
+<meta name="description" content="Actividad interactiva para reflexionar sobre memoria, emoción y pensamiento.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='6' y='3' width='20' height='26' rx='2' fill='%23fbf8ec'/><path d='M10 10h12M10 15h12M10 20h8' stroke='%23b31515' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <span class="marca">La comanda bajo presión</span>
+  <button id="sonido" class="chip" type="button" aria-pressed="true">Sonido: sí</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<div id="reclamo" class="reclamo" role="status" aria-live="assertive" hidden></div>
+<noscript><p class="hoja">Esta actividad necesita JavaScript.</p></noscript>
+<script src="juego.js"></script>
+</body>
+</html>
